@@ -36,7 +36,7 @@ We always need help *finding publications* to add. If you know of a publication 
 Some publications are missing their original source material. Usually these are very old legacy publications. If you know where a publication might be found, or who to contact, leave a note on any of these issues.
 3. [Help us digitize publications](https://github.com/allometric/allometric/issues?q=is%3Aissue+is%3Aopen+label%3A%22digitization+needed%22).
 We always need help *digitizing legacy reports*, at this link you will find a list of reports that need manual digitization. These can be handled by anyone with Excel and a cup of coffee.
-4. [Learn how to install and write models](https://allometric.github.io/allometric/articles/installing_a_model.html).
+4. [Learn how to install and write models](https://allometric.org/guides/contributing/).
 Motivated users can learn how to author model YAML files and submit pull
 requests. Users comfortable with YAML and git can handle this task.
 
